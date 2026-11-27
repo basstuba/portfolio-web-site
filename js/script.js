@@ -31,42 +31,45 @@ document.addEventListener("DOMContentLoaded", function () {
 const back = document.getElementById("left-arrow");
 const next = document.getElementById("right-arrow");
 
-const totalSlides = document.querySelectorAll(".article-img-slide").length;
-let currentIndex = 0;
+// スライダーのないページでは矢印要素が null になりエラーが出るため、要素がある場合だけ処理する
+if (back && next) {
+  const totalSlides = document.querySelectorAll(".article-img-slide").length;
+  let currentIndex = 0;
 
-const slidePosition = () => {
-  const list = document.querySelector(".article-img-list");
-  const slideWidth = document.querySelector(".article-img-wrapper").clientWidth;
-  list.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
+  const slidePosition = () => {
+    const list = document.querySelector(".article-img-list");
+    const slideWidth = document.querySelector(".article-img-wrapper").clientWidth;
+    list.style.transform = `translateX(-${currentIndex * slideWidth}px)`;
 
-  if (currentIndex === 0) {
-    back.style.display = "none";
-  } else {
-    back.style.display = "unset";
-  }
+    if (currentIndex === 0) {
+      back.style.display = "none";
+    } else {
+      back.style.display = "unset";
+    }
 
-  if (currentIndex === totalSlides - 1) {
-    next.style.display = "none";
-  } else {
-    next.style.display = "unset";
-  }
-};
+    if (currentIndex === totalSlides - 1) {
+      next.style.display = "none";
+    } else {
+      next.style.display = "unset";
+    }
+  };
 
-// 左矢印
-back.addEventListener("click", () => {
-  if (currentIndex > 0) {
-    currentIndex--;
-    slidePosition();
-  }
-});
+  // 左矢印
+  back.addEventListener("click", () => {
+    if (currentIndex > 0) {
+      currentIndex--;
+      slidePosition();
+    }
+  });
 
-// 右矢印
-next.addEventListener("click", () => {
-  if (currentIndex < totalSlides - 1) {
-    currentIndex++;
-    slidePosition();
-  }
-});
+  // 右矢印
+  next.addEventListener("click", () => {
+    if (currentIndex < totalSlides - 1) {
+      currentIndex++;
+      slidePosition();
+    }
+  });
 
-// ウィンドウリサイズ時にスライド位置を再計算
-window.addEventListener("resize", slidePosition);
+  // ウィンドウリサイズ時にスライド位置を再計算
+  window.addEventListener("resize", slidePosition);
+}
