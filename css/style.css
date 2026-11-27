@@ -490,6 +490,16 @@ img {
   margin-top: 5px;
 }
 
+.article-sp-movie {
+  display: block;
+  width: 260px;
+  max-width: 100%;
+  height: auto;
+  margin-right: auto;
+  margin-left: auto;
+  border: 1px solid #e6e6e6;
+}
+
 .home-link {
   text-align: center;
 }

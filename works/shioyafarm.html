@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1.0,user-scalable=no">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="しおや農園（直販ECサイト）の開発 | TAKAYOSHI SHIOYAの開発実績">
+  <meta property="og:url" content="https://t-shioya.com/works/shioyafarm.html">
+  <meta property="og:description" content="架空の家族農家を題材にした直販ECサイト。カード・銀行振込・代金引換の3つの支払方法と、高齢の生産者向けにスマートフォンで使える管理画面を、Laravel/LivewireでClaude Codeと開発した個人開発作品です。">
+  <meta property="og:image" content="https://t-shioya.com/img/works_image/shioyafarm-item-1200.jpg">
+  <meta name="description" content="架空の家族農家を題材にした直販ECサイト。カード・銀行振込・代金引換の3つの支払方法と、高齢の生産者向けにスマートフォンで使える管理画面を、Laravel/LivewireでClaude Codeと開発した個人開発作品です。" />
+  <title>TAKAYOSHI SHIOYA ポートフォリオ</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css?family=Material+Icons+Outlined" rel="stylesheet">
+  <link href="../css/ress.css" media="all" rel="stylesheet" type="text/css" />
+  <link href="../css/style.css" media="all" rel="stylesheet" type="text/css" />
+  <link rel="shortcut icon" href="../img/shortcut-icon.png" />
+  <link rel="canonical" href="https://t-shioya.com/works/shioyafarm.html" />
+</head>
+
+<body>
+  <div class="wrapper">
+
+    <!-- header -->
+    <header class="header ">
+      <div class="header-inner">
+        <h1 class="header-logo">
+          <a href="../">TAKAYOSHI SHIOYA</a>
+        </h1>
+        <nav class="header-nav">
+          <ul class="header-nav-list">
+            <li class="header-nav-item"><a href="../#works">WORKS</a></li>
+            <li class="header-nav-item"><a href="../#skill">SKILL</a></li>
+            <li class="header-nav-item"><a href="../#about">ABOUT</a></li>
+            <li class="header-nav-item"><a href="../#contact">CONTACT</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!-- /header -->
+
+    <main class="content">
+
+      <article class="article">
+        <div class="article-inner">
+          <h2 class="article-title">しおや農園（直販ECサイト）の開発</h2>
+          <div class="article-img-wrapper">
+            <div class="article-left-arrow">
+              <img class="left-arrow__image" src="../img/left-arrow.png" id="left-arrow" alt="left-arrow">
+            </div>
+            <ul class="article-img-list">
+              <li class="article-img-slide">
+                <img class="article-img-slide__item" src="../img/works_image/shioyafarm-top-1200.jpg" alt="トップページ（PC）">
+              </li>
+              <li class="article-img-slide">
+                <img class="article-img-slide__item" src="../img/works_image/shioyafarm-item-1200.jpg" alt="商品詳細ページ（PC）">
+              </li>
+              <li class="article-img-slide">
+                <img class="article-img-slide__item" src="../img/works_image/shioyafarm-purchase-1200.png" alt="購入ページの支払方法の選択（PC）">
+              </li>
+              <li class="article-img-slide">
+                <img class="article-img-slide__item" src="../img/works_image/shioyafarm-mypage-1200.png" alt="マイページ（PC）">
+              </li>
+              <li class="article-img-slide">
+                <img class="article-img-slide__item" src="../img/works_image/shioyafarm-admin-orders-1200.png" alt="管理画面の注文一覧（PC）">
+              </li>
+              <li class="article-img-slide">
+                <img class="article-img-slide__item" src="../img/works_image/shioyafarm-admin-item-form-1200.png" alt="管理画面の商品の登録（PC）">
+              </li>
+            </ul>
+            <div class="article-right-arrow">
+              <img class="right-arrow__image" src="../img/right-arrow.png" id="right-arrow" alt="right-arrow">
+            </div>
+          </div>
+          <div class="article-body">
+            <h3 class="article-info-title">区分</h3>
+            <p>個人開発</p>
+            <h3 class="article-info-title">期間</h3>
+            <p>2025年7月 企画・設計 （1ヶ月）/ 2026年10月〜11月 実装（2ヶ月）</p>
+            <h3 class="article-info-title">概要</h3>
+            <p>
+              小規模な家族農家のための、直販型のECサイトです。架空の農園「しおや農園」を題材にした、ポートフォリオ用の作品です。生産者の想いやこだわりを伝える商品ページと、高齢の生産者でも使いやすい管理画面を目標にしました。管理画面はスマートフォンでも使う想定のため、公開側・管理画面のすべてのページをスマートフォンの画面幅にも対応させています。
+            </p>
+            <p>
+              公開しているデモは現在ありません。GitHub リポジトリの手順で、手元の Docker で動かすことができます。
+            </p>
+            <h3 class="article-info-title">機能一覧</h3>
+            <h4>公開側（お客様）</h4>
+            <ul class="article-function-list">
+              <li class="article-function">商品一覧・商品詳細・カート</li>
+              <li class="article-function">購入と予約（予約限定の商品は予約のみ受付）</li>
+              <li class="article-function">3種類の支払方法：クレジットカード（Stripe Checkout）、銀行振込（Stripe の PaymentIntent）、代金引換（手数料を加算）</li>
+              <li class="article-function">会員登録・ログイン・パスワード再設定</li>
+              <li class="article-function">マイページ（購入・予約の履歴、配送先の追加、登録情報の変更、退会）</li>
+              <li class="article-function">お問い合わせ、お知らせ、送料案内・特定商取引法に基づく表記などの案内ページ</li>
+              <li class="article-function">購入・予約のサンクスメール、会員登録完了メール</li>
+            </ul>
+            <h4>管理画面</h4>
+            <ul class="article-function-list">
+              <li class="article-function">会員・注文・予約・お問い合わせ・お知らせの一覧と検索</li>
+              <li class="article-function">注文・予約の発送済みのチェックと取消、Excel へのエクスポート</li>
+              <li class="article-function">お問い合わせの対応済みのチェック、退会済みの会員の削除</li>
+              <li class="article-function">資材（発送用の化粧箱など）の在庫の管理</li>
+              <li class="article-function">お知らせの作成・修正、掲載商品の登録・修正・削除（画像は縮小して WebP に変換）</li>
+              <li class="article-function">会員・お問い合わせへのメールの作成と送信</li>
+              <li class="article-function">管理者のログイン（メールの確認コードによる二段階認証）とパスワード再設定</li>
+            </ul>
+            <h3 class="article-info-title">スマートフォンでの購入の流れ</h3>
+            <p>スマートフォンで、商品を選んでから代金引換で注文するまでの流れです。</p>
+            <img class="article-sp-movie" src="../img/works_image/shioyafarm-purchase-flow-sp.gif" alt="商品一覧から商品詳細、カート、購入ページで代金引換を選び、注文を確定してサンクスページが出るまでの流れ（スマートフォン）">
+            <h3 class="article-info-title">設計で工夫した点</h3>
+            <p>保存する個人情報を増やさないこと、乗っ取られたときの被害を広げないことを優先しました。</p>
+            <ul class="article-function-list">
+              <li class="article-function">管理画面から送ったメールは DB に本文を保存せず、控えを農園のアドレスに BCC で送って、農園のメールボックスに記録を残す</li>
+              <li class="article-function">メール作成のフォームは、メールアドレスではなく「宛先の種類と ID」だけを送る（フォームを書き換えても任意のアドレスには送れない）</li>
+              <li class="article-function">退会はまず論理削除にし、取引が終わってから管理者が物理削除する（関連する記録やパスワード再設定のトークンも削除）</li>
+              <li class="article-function">管理者はシーダーで登録するだけにし、画面からの追加・削除は作らない（管理者を作れる入口を増やさない）</li>
+              <li class="article-function">ログイン・会員登録・パスワード再設定・お問い合わせ・管理者の確認コードの入力に回数制限をかける</li>
+            </ul>
+            <h3 class="article-info-title">Claude Code での開発</h3>
+            <p>
+              Claude Code（Anthropic の AI コーディングツール）と一緒に開発しました。仕様と方針の決定・受け入れの判断は私が行い、実装・テスト・受け入れテストの操作はサブエージェントに任せています。1つの機能は、次の流れで進めました。
+            </p>
+            <ul class="article-function-list">
+              <li class="article-function">設計書から受け入れ条件と UAT（受け入れテスト）のシナリオを作り、私が確認する</li>
+              <li class="article-function">implementer エージェントが実装し、PHPUnit のテストを書いて通す</li>
+              <li class="article-function">uat-tester エージェントが Playwright で画面を操作し、シナリオどおりに動くか確かめる</li>
+              <li class="article-function">差分をレビューする</li>
+              <li class="article-function">私がチェックリストで受け入れを確認し、検証のスクリプトを通してからマージする</li>
+            </ul>
+            <p>
+              依頼文での指示だけに頼らず、hook・権限の設定・規約のファイルで、守るべきことを仕組みとして守らせました。体制を作った経緯や、うまくいったこと・いかなかったことは<a href="https://github.com/basstuba/shioyafarm/blob/main/docs/retrospective.md">振り返り</a>にまとめています。
+            </p>
+            <h3 class="article-info-title">テスト・品質</h3>
+            <ul class="article-function-list">
+              <li class="article-function">PHPUnit：2107件、カバレッジ 98.9%</li>
+              <li class="article-function">Larastan：レベル5、エラー0件</li>
+              <li class="article-function">Playwright による E2E テスト（PC とスマートフォンの画面幅で実行）</li>
+              <li class="article-function">GitHub Actions の CI（main への push ごとに Pint・Larastan・PHPUnit・依存の脆弱性の確認・ビルドを実行）</li>
+            </ul>
+            <h3 class="article-info-title">使用技術</h3>
+            <h4>言語</h4>
+            <ul class="article-skill-list">
+              <li class="article-skill">HTML</li>
+              <li class="article-skill">CSS</li>
+              <li class="article-skill">PHP</li>
+              <li class="article-skill">JavaScript</li>
+            </ul>
+            <h4>フレームワーク</h4>
+            <ul class="article-skill-list">
+              <li class="article-skill">Laravel</li>
+              <li class="article-skill">Livewire</li>
+              <li class="article-skill">Alpine.js</li>
+              <li class="article-skill">Tailwind CSS</li>
+            </ul>
+            <h4>ライブラリ・サービス</h4>
+            <ul class="article-skill-list">
+              <li class="article-skill">Laravel Fortify</li>
+              <li class="article-skill">Stripe</li>
+            </ul>
+            <h4>DB・ツール</h4>
+            <ul class="article-skill-list__tool">
+              <li class="article-skill">MySQL</li>
+              <li class="article-skill">Docker</li>
+              <li class="article-skill">Vite</li>
+              <li class="article-skill">Git / GitHub</li>
+              <li class="article-skill">GitHub Actions</li>
+              <li class="article-skill">PHPUnit</li>
+              <li class="article-skill">Larastan</li>
+              <li class="article-skill">Laravel Pint</li>
+              <li class="article-skill">Playwright</li>
+              <li class="article-skill">Claude Code</li>
+            </ul>
+            <h3 class="article-info-title">GitHub リポジトリURL</h3>
+            <p><a href="https://github.com/basstuba/shioyafarm">https://github.com/basstuba/shioyafarm</a></p>
+          </div>
+          <div class="home-link">
+            <a href="../#works">Works一覧へ</a>
+          </div>
+        </div>
+      </article>
+
+      <div class="page-top" id="js-page-top">
+        <span class="material-icons-outlined">expand_less</span>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="copyright">&copy;TAKAYOSHI SHIOYA</div>
+    </footer>
+    <!-- /footer -->
+
+  </div>
+  <script src="../js/script.js"></script>
+</body>
+</html>
