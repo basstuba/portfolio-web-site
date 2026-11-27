@@ -1,2 +1,5 @@
+# macOS が自動で作るファイル
+.DS_Store
+
 # Playwright MCP が動作確認のときに作るファイル
 .playwright-mcp/
